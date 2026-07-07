@@ -1,0 +1,14 @@
+[project]
+name = "binance-futures-testnet-cli"
+version = "0.1.0"
+description = "A test bot made for round 0."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "python-binance>=1.0.37",
+    "typer>=0.26.8",
+]
+[tool.pyright]
+venvPath = "."
+venv = ".venv"

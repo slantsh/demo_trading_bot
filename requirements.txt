@@ -1,0 +1,4 @@
+python-dotenv>=0.9.9
+python-binance>=1.0.37
+typer>=0.26.8
+rich>=13.0.0
